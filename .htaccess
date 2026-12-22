@@ -6,7 +6,12 @@ RedirectMatch 404 /\.git
 # SECTION END GIT PROTECTION
 
 
-# The host's own "not found" page is broken and turns every bad link into a 500
+# A leftover rule outside this folder appears to send unknown addresses to an
+# index.php that no longer exists, which ends in a 500. This site needs no
+# rewriting, so switch it off and let missing pages reach 404.html.
+<IfModule mod_rewrite.c>
+    RewriteEngine Off
+</IfModule>
 ErrorDocument 404 /404.html
 
 # Media and fonts are already compressed. Compressing them again also breaks
