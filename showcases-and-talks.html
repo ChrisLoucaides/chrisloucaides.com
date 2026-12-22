@@ -1,207 +1,103 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="css/reset.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet"
-          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Showcases and talks by Chris Loucaides</title>
+    <meta name="description" content="The Cyprus Comic Con app, the Marshmallow DLQ Dashboard, and a talk on UX from a backend perspective.">
+    <link rel="canonical" href="https://chrisloucaides.com/showcases-and-talks.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Showcases and talks by Chris Loucaides">
+    <meta property="og:description" content="The Cyprus Comic Con app, the Marshmallow DLQ Dashboard, and a talk on UX from a backend perspective.">
+    <meta property="og:url" content="https://chrisloucaides.com/showcases-and-talks.html">
+    <meta property="og:image" content="https://chrisloucaides.com/content/social-card.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0d274b">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/master.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.1/dist/umd/popper.min.js"
-            integrity="sha384-SR1sx49pcuLnqZUnnPwx6FCym0wLsk5JZuNx2bPPENzswTNFaQU1RDvt3wT4gWFG"
-            crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.min.js"
-            integrity="sha384-j0CNLUeiqtyaRmlzUHCPZ+Gy5fQu0dQ6eZ/xAww941Ai1SxSY+0EQqNXNE6DZiVc"
-            crossorigin="anonymous"></script>
-    <script defer src="js/typewriter.js"></script>
-    <script defer src="js/timeline.js"></script>
-    <title>Chris Loucaides' Portfolio</title>
+    <script src="js/site.js" type="module"></script>
 </head>
-<body class="p-0">
+<body>
+<a class="skip-link" href="#showcases">Skip to content</a>
 
-<div id="home">
-    <!--Nav-->
-    <nav data-aos="fade-down" data-aos-duration="1000"
-         class="navbar-large navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-4 py-lg-2">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarTogglerDemo02">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-                <ul class="navbar-nav mx-auto fs-5">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#experience">Experience</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="showcases-and-talks.html#showcases">Showcases &amp; Talks</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://www.linkedin.com/in/chrisloucaides/"
-                           target="_blank">LinkedIn</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <nav data-aos="fade-down" data-aos-duration="1000"
-         class="navbar-small navbar-expand-lg navbar-dark bg-dark fixed-top py-4 py-lg-2">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarTogglerDemo02">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-                <ul class="navbar-nav mx-auto fs-5">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#experience">Experience</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="showcases-and-talks.html#showcases">Showcases &amp; Talks</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://www.linkedin.com/in/chrisloucaides/"
-                           target="_blank">LinkedIn</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!--Nav-->
-
-    <!--Background-->
-    <div id="hero">
-        <video autoplay muted loop poster="" id="frappe">
-            <source src="content/coding.mp4" type="video/mp4">
-        </video>
-
-        <div class="content d-flex align-items-center">
-            <div data-aos="zoom-in" class="container text-center">
-                <h1>Chris Loucaides</h1>
-                <h1>I'm a
-                    <span class="txt-type" data-wait="3000" data-words='["Developer", "Filmmaker", "Creator"]'></span>
-                </h1>
-            </div>
-        </div>
-    </div>
+<div class="on-pine">
+    <header class="site-header wrap">
+        <a class="logo" href="index.html" target="_blank" rel="noopener" aria-label="Chris Loucaides, home">&lt;CL/&gt;</a>
+        <button class="button menu-button" type="button" popovertarget="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main" popover>
+            <button class="button menu-close" type="button" popovertarget="site-nav" popovertargetaction="hide">Close</button>
+            <a href="index.html#about" target="_blank" rel="noopener">About</a>
+            <a href="index.html#experience" target="_blank" rel="noopener">Experience</a>
+            <a href="showcases-and-talks.html" aria-current="page">Showcases</a>
+            <a href="index.html#skills" target="_blank" rel="noopener">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <h1 class="page-title wrap">Showcases and talks <span class="emoji" aria-hidden="true">🎬</span></h1>
 </div>
 
-<div class="container mt-5 pb-5" id="showcases">
-    <h1 data-aos="fade-down" class="text-center display-4 font-weight-bold">Showcases &amp; Talks</h1>
-    <hr data-aos="flip-left">
-
-    <div class="row mt-5">
-        <div class="col-lg-8 mx-auto mb-5">
-            <h2 data-aos="fade-up" class="text-center mb-4">Cyprus Comic Con App</h2>
-            <div data-aos="fade-up" class="ratio ratio-16x9 mb-4">
-                <video autoplay muted loop playsinline title="Cyprus Comic Con App">
-                    <source src="content/app-install-animated-1920x1080-30s.mp4" type="video/mp4">
-                </video>
-            </div>
-            <p data-aos="fade-up" class="fs-4 text-center">
-                The official Cyprus Comic Con app, which I helped build for iOS and Android.
-            </p>
-            <div data-aos="fade-up" class="d-flex justify-content-center align-items-center flex-wrap gap-3">
-                <a href="https://apps.apple.com/us/app/cyprus-comic-con/id6809357512" target="_blank">
-                    <img src="content/app-store-badge.svg"
-                         alt="Download on the App Store" style="height: 54px;">
-                </a>
-                <a href="https://play.google.com/store/apps/details?id=org.cypruscomiccon.app" target="_blank">
-                    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-                         alt="Get it on Google Play" style="height: 80px; margin: -13px;">
-                </a>
+<main class="wrap" id="showcases">
+    <section class="showcase enter" id="ccc-app">
+        <div class="showcase-media">
+            <video class="play-in-view" muted loop playsinline controls preload="none" poster="content/app-poster.webp" width="1920" height="1080" aria-label="Silent promotional clip for the Cyprus Comic Con app">
+                <source src="content/cyprus-comic-con-app.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="showcase-text">
+            <h2>Cyprus Comic Con app</h2>
+            <p>The official Cyprus Comic Con app, which I helped build for iOS and Android.</p>
+            <div class="store-links">
+                <a href="https://apps.apple.com/us/app/cyprus-comic-con/id6809357512" target="_blank" rel="noopener"><img src="content/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
+                <a href="https://play.google.com/store/apps/details?id=org.cypruscomiccon.app" target="_blank" rel="noopener"><img src="content/google-play-badge.webp" alt="Get it on Google Play" width="403" height="120"></a>
             </div>
         </div>
+    </section>
 
-        <hr data-aos="flip-left" class="my-4">
-
-        <div class="col-lg-8 mx-auto mt-4 mb-5">
-            <h2 data-aos="fade-up" class="text-center mb-4">Marshmallow DLQ Dashboard</h2>
-            <div data-aos="fade-up" class="ratio ratio-16x9 mb-4">
-                <iframe src="https://www.youtube.com/embed/fqKyLw58WUI"
-                        title="Marshmallow DLQ Dashboard"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen></iframe>
-            </div>
-            <p data-aos="fade-up" class="fs-4 text-center">
-                A showcase of the Dead Letter Queue (DLQ) Dashboard built at Marshmallow as part of a hackathon, designed to give
-                engineers real-time visibility into failed messages across our microservices.
-            </p>
+    <section class="showcase enter" id="dlq-dashboard">
+        <div class="showcase-media">
+            <a class="youtube" href="https://www.youtube.com/watch?v=fqKyLw58WUI" target="_blank" rel="noopener" data-video="fqKyLw58WUI" data-title="Marshmallow DLQ Dashboard">
+                <img src="content/video-thumbs/dlq-dashboard.webp" alt="" width="960" height="540" loading="lazy">
+                <span class="youtube-play">Play video<span class="visually-hidden">: Marshmallow DLQ Dashboard</span></span>
+            </a>
         </div>
-
-        <hr data-aos="flip-left" class="my-4">
-
-        <div class="col-lg-8 mx-auto mt-4 mb-5">
-            <h2 data-aos="fade-up" class="text-center mb-4">UX: A Backend Perspective</h2>
-            <div data-aos="fade-up" class="ratio ratio-16x9 mb-4">
-                <iframe src="https://www.youtube.com/embed/nDy_LgXXpww"
-                        title="UX A Backend Perspective"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen></iframe>
-            </div>
-            <p data-aos="fade-up" class="fs-4 text-center">
-                A talk exploring how backend engineers can contribute meaningfully to user experience.
-                Rather than treating UX as purely a frontend or design concern, this talk argues that
-                decisions made deep in the stack — around API contracts, error handling, and data
-                modelling — have a direct and often underappreciated impact on what users ultimately see and feel.
-            </p>
+        <div class="showcase-text">
+            <h2>Marshmallow DLQ Dashboard</h2>
+            <p>A showcase of the Dead Letter Queue (DLQ) Dashboard built at Marshmallow as part of a hackathon, designed to give engineers real-time visibility into failed messages across our microservices.</p>
         </div>
-    </div>
-</div>
+    </section>
 
+    <section class="showcase enter" id="ux-talk">
+        <div class="showcase-media">
+            <a class="youtube" href="https://www.youtube.com/watch?v=nDy_LgXXpww" target="_blank" rel="noopener" data-video="nDy_LgXXpww" data-title="UX: A Backend Perspective">
+                <img src="content/video-thumbs/ux-backend.webp" alt="" width="960" height="540" loading="lazy">
+                <span class="youtube-play">Play video<span class="visually-hidden">: UX: A Backend Perspective</span></span>
+            </a>
+        </div>
+        <div class="showcase-text">
+            <h2>UX: A Backend Perspective</h2>
+            <p>A talk exploring how backend engineers can contribute meaningfully to user experience.</p>
+            <p>Rather than treating UX as purely a frontend or design concern, it argues that decisions made deep in the stack, around API contracts, error handling and data modelling, have a direct and often underappreciated impact on what users ultimately see and feel.</p>
+        </div>
+    </section>
+</main>
 
-<footer class="bg-dark text-center text-lg-start">
-    <!-- Copyright -->
-    <div class="footer-container pt-3">
-        <ul class="footer-icons d-flex justify-content-center pe-3">
-            <li><a href="https://www.linkedin.com/in/chrisloucaides/" target="_blank"><img width="50em"
-                                                                                           src="content/linkedin.png"
-                                                                                           alt=""></a></li>
-            <li><a href="mailto:info@chrisloucaides.com" target="_blank"><img width="50em" src="content/mail.png"
-                                                                              alt=""></a>
-            </li>
-            <li><a href="https://github.com/ChrisLoucaides/" target="_blank"><img class="github" width="50em"
-                                                                                  src="content/github_100px.png"
-                                                                                  alt=""></a>
-            </li>
-            <li class="twitter-icon"><a href="https://twitter.com/ChrisLoucaides/" target="_blank"><img width="50em"
-                                                                                                        src="content/twitter.png"
-                                                                                                        alt=""></a>
-            </li>
+<footer class="site-footer on-pine" id="contact">
+    <div class="wrap">
+        <h2 class="section-title">Get in touch <span class="emoji" aria-hidden="true">📬</span></h2>
+        <a class="email enter" href="mailto:info@chrisloucaides.com">info@chrisloucaides.com</a>
+        <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/chrisloucaides/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/ChrisLoucaides/" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://twitter.com/ChrisLoucaides/" target="_blank" rel="noopener">Twitter</a></li>
         </ul>
-    </div>
-    <div class="footer-text text-center pt-2 pb-1" style="background-color: rgba(0, 0, 0, 0.2);">
-        <p class="d-flex justify-content-center fs-6">©
-            <script>document.write(new Date().getFullYear())</script>
-            Copyright Christos Loucaides | &nbsp; <a href="index.html">Home</a></p>
+        <p class="copyright">© <span class="year">2026</span> Christos Loucaides</p>
     </div>
 </footer>
-
-<script>
-    AOS.init();
-</script>
-
 
 </body>
 </html>

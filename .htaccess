@@ -4,3 +4,22 @@ AddOutputFilterByType DEFLATE "application/atom+xml" "application/javascript" "a
 # SECTION BEGIN GIT PROTECTION
 RedirectMatch 404 /\.git
 # SECTION END GIT PROTECTION
+
+
+# Media and fonts are already compressed. Compressing them again also breaks
+# the range requests Safari needs to play video.
+<IfModule mod_setenvif.c>
+    SetEnvIfNoCase Request_URI "\.(mp4|webp|png|jpg|ico|woff2)$" no-gzip
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 hour"
+    ExpiresByType text/javascript "access plus 1 hour"
+    ExpiresByType application/javascript "access plus 1 hour"
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType video/mp4 "access plus 1 month"
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

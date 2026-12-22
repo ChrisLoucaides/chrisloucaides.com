@@ -1,394 +1,264 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="css/reset.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet"
-          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chris Loucaides, backend engineer</title>
+    <meta name="description" content="Chris Loucaides is a backend engineer, at Sky from January 2027, working with Java, Spring Boot, Kafka and Kubernetes, who also makes short films.">
+    <link rel="canonical" href="https://chrisloucaides.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chris Loucaides, backend engineer">
+    <meta property="og:description" content="Chris Loucaides is a backend engineer, at Sky from January 2027, working with Java, Spring Boot, Kafka and Kubernetes, who also makes short films.">
+    <meta property="og:url" content="https://chrisloucaides.com/">
+    <meta property="og:image" content="https://chrisloucaides.com/content/social-card.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0d274b">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="content/coding-poster.webp" as="image">
     <link rel="stylesheet" href="css/master.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.1/dist/umd/popper.min.js"
-            integrity="sha384-SR1sx49pcuLnqZUnnPwx6FCym0wLsk5JZuNx2bPPENzswTNFaQU1RDvt3wT4gWFG"
-            crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.min.js"
-            integrity="sha384-j0CNLUeiqtyaRmlzUHCPZ+Gy5fQu0dQ6eZ/xAww941Ai1SxSY+0EQqNXNE6DZiVc"
-            crossorigin="anonymous"></script>
-    <script defer src="js/typewriter.js"></script>
-    <script defer src="js/timeline.js"></script>
-    <title>Chris Loucaides' Portfolio</title>
+    <script src="js/site.js" type="module"></script>
 </head>
-<body class="p-0">
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
 
-<div id="home">
-    <!--Nav-->
-    <nav data-aos="fade-down" data-aos-duration="1000"
-         class="navbar-large navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-4 py-lg-2">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarTogglerDemo02">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-                <ul class="navbar-nav mx-auto fs-5">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#experience">Experience</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="showcases-and-talks.html#showcases">Showcases &amp; Talks</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://www.linkedin.com/in/chrisloucaides/"
-                           target="_blank">LinkedIn</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+<div class="hero on-pine">
+    <video class="hero-film" poster="content/coding-poster.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+        <source src="content/coding-1080.mp4" type="video/mp4" media="(min-width: 80rem)">
+        <source src="content/coding-720.mp4" type="video/mp4">
+    </video>
 
-    <nav data-aos="fade-down" data-aos-duration="1000"
-         class="navbar-small navbar-expand-lg navbar-dark bg-dark fixed-top py-4 py-lg-2">
-        <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarTogglerDemo02">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-                <ul class="navbar-nav mx-auto fs-5">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#experience">Experience</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="showcases-and-talks.html#showcases">Showcases &amp; Talks</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://www.linkedin.com/in/chrisloucaides/"
-                           target="_blank">LinkedIn</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+    <header class="site-header wrap">
+        <a class="logo" href="#top" aria-label="Chris Loucaides, home">&lt;CL/&gt;</a>
+        <button class="button menu-button" type="button" popovertarget="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main" popover>
+            <button class="button menu-close" type="button" popovertarget="site-nav" popovertargetaction="hide">Close</button>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="showcases-and-talks.html" target="_blank" rel="noopener">Showcases</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-    <!--Nav-->
-
-    <!--Background-->
-    <div id="hero">
-        <video autoplay muted loop poster="" id="frappe">
-            <source src="content/coding.mp4" type="video/mp4">
-        </video>
-
-        <div class="content d-flex align-items-center">
-            <div data-aos="zoom-in" class="container text-center">
-                <h1>Chris Loucaides</h1>
-                <h1>I'm a
-                    <span class="txt-type" data-wait="3000" data-words='["Developer", "Filmmaker", "Creator"]'></span>
-                </h1>
-            </div>
+    <div class="hero-body wrap">
+        <h1 class="name">
+            <span class="visually-hidden">Chris Loucaides</span>
+            <span class="name-line name-first" data-text="Chris" aria-hidden="true">Chris</span>
+            <span class="name-line name-last" data-text="Loucaides" aria-hidden="true">Loucaides</span>
+        </h1>
+        <div class="hero-foot">
+            <p class="hero-role">
+                <span class="role-all">I'm a developer, filmmaker and creator</span>
+                <span class="role-cycle" aria-hidden="true">I'm a <span class="glitch" data-words='["Developer", "Filmmaker", "Creator"]' data-text="Developer">Developer</span></span>
+            </p>
+            <button class="button film-toggle" type="button" hidden>Play animation</button>
         </div>
     </div>
 </div>
 
-<div id="about" class="container mt-5">
-    <h1 data-aos="fade-down" class="text-center display-4 font-weight-bold">About Me</h1>
-    <hr data-aos="flip-left">
-    <div class="row mt-4 align-items-center">
-        <div class="col-lg-6 mb-3">
-            <figure class="text-center">
-                <img data-aos="fade-right" class="img-fluid mx-auto d-block" src="./content/DevFest.png"
-                     alt="Your Image" style="width: 50%">
-                <figcaption class="mt-2 text-muted">Picture of me at Google Devfest 2023</figcaption>
-            </figure>
+<main id="main">
+    <section class="section wrap about" id="about">
+        <figure class="about-photo enter">
+            <img src="content/devfest.webp" width="498" height="805" loading="lazy"
+                 alt="Chris, with curly dark hair and glasses, sitting in the audience wearing a DevFest lanyard">
+            <figcaption>Me at Google DevFest 2023</figcaption>
+        </figure>
+        <div class="prose about-text">
+            <h2 class="section-title">About me <span class="emoji" aria-hidden="true">👋</span></h2>
+            <p class="lead">My name is Christos Loucaides, and I am a First Class BSc (Hons) Computer Science with Management graduate from <a href="https://www.qmul.ac.uk/" target="_blank" rel="noopener">Queen Mary, University of London</a>.</p>
+            <p>I initially built this website as part of my “Fundamentals of Web Technologies” module back in 2020, during my first year of university, but have decided to keep it up to date to showcase some skills and experiences that I've picked up throughout the years. One example is the CI/CD pipeline I set up for this site through GitHub Actions, meaning all my changes are deployed as soon as I hit Ctrl+Shift+K in my <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noopener">IDE</a>!</p>
+            <p>Although I consider myself fortunate that programming, one of my hobbies, has become my career, I also find joy in other activities in my spare time:</p>
+            <ul>
+                <li>Running and playing in Super Smash Bros. Ultimate tournaments <span class="emoji" aria-hidden="true">🎮</span></li>
+                <li>Playing squash <span class="emoji" aria-hidden="true">🎾</span></li>
+                <li>Creating short films <span class="emoji" aria-hidden="true">🎥</span></li>
+            </ul>
         </div>
-        <div class="col-lg-6">
-            <h2 data-aos="fade-left" class="align-items-center text-center display-5 font-weight-bold">Hi there!
-                &#128075;</h2>
-            <hr>
-            <div data-aos="fade-left">
-                <p class="fs-4">My name is <strong>Christos Loucaides</strong>, and I am a First Class, BSc
-                    (Hons) Computer Science with Management graduate, from <a href="" target="_blank">Queen Mary, University of London</a>.</p>
-                <p class="fs-4">I initially built this website as part of my "Fundamentals of Web Technologies module",
-                    back in 2020 during my first year of university, but have decided to keep it up to date, in order
-                    to showcase some skills and experiences that I've picked up throughout the years. One such example
-                    would be that I've set up a CI/CD pipeline for this site through GitHub actions, meaning all my
-                    changes
-                    are deployed as soon as I hit ctr+shift+k on my <a href="https://www.jetbrains.com/idea/" target="_blank">IDE</a>!</p>
-                <p class="fs-4">Although I consider myself fortunate that programming, one of my hobbies, has become
-                    my career, I also find joy in engaging with various other activities during my spare time, such
-                    as:</p>
-                <ul>
-                    <li class="fs-4">Running/Playing in Super Smash Bros. Ultimate Tournaments &#127918;</li>
-                    <li class="fs-4">Playing Squash &#127934;</li>
-                    <li class="fs-4">Creating short films &#127909;</li>
-                </ul>
-            </div>
+    </section>
+
+    <section class="section experience" id="experience">
+        <h2 class="section-title wrap">Experience <span class="emoji" aria-hidden="true">💼</span></h2>
+        <div class="jobs wrap">
+            <article class="job" id="sky-2027" data-start="2027-01">
+                <header>
+                    <h3 class="job-company"><img class="job-logo" src="content/companies/sky.webp" alt="Sky" width="140" height="86" loading="lazy"></h3>
+                    <p class="job-role">Software Engineer</p>
+                    <p>From January 2027</p>
+                </header>
+                <div class="prose">
+                    <p>January 2027 marks my return to <a href="https://www.sky.com/" target="_blank" rel="noopener">Sky</a>, where I built my core foundations as an engineer during <a href="#sky">my year-long internship</a>.</p>
+                </div>
+            </article>
+            <article class="job" id="giffgaff" data-start="2026-04" data-end="2026-12">
+                <header>
+                    <h3 class="job-company"><img class="job-logo" src="content/companies/giffgaff.webp" alt="giffgaff" width="208" height="58" loading="lazy"></h3>
+                    <p class="job-role">Software Engineer</p>
+                    <p>April 2026 to December 2026</p>
+                </header>
+                <div class="prose">
+                    <p>I joined <a href="https://www.giffgaff.com/" target="_blank" rel="noopener">giffgaff</a> as part of their newly formed <strong>Broadband</strong> team, building the order fulfilment platform that takes a member from placing a broadband order all the way through to a completed engineer installation and live service.</p>
+                    <p>The stack was <strong>Java (Spring Boot) microservices running on Kubernetes</strong>, communicating over <strong>Kafka</strong> and backed by <strong>PostgreSQL</strong>. Because the domain was new, there was a lot of genuinely greenfield work. I <strong>architected cross-service support for a new Rewards product domain</strong> spanning three separate services, which meant extending a shared company-wide API contract, reworking the central product catalogue's domain model, and designing a product-sync capability from scratch. Making the call to build it event-driven rather than follow the legacy HTTP-triggered pattern, and then having to evidence and defend that decision, is the kind of ownership I really enjoyed there.</p>
+                    <p>A lot of my time went on <strong>reliability and observability</strong>. I built a Kafka producer that captures upstream error codes into <strong>Snowflake</strong>, with a <strong>Streamlit</strong> dashboard on top, which gave the business its first real view of which upstream rejections were causing members to fail repeatedly when rebooking appointments. I also held <strong>on-call responsibility</strong> for the services I built, and cared a lot about testing: I used <strong>mutation testing</strong> alongside line and branch coverage, and wrote <strong>Cucumber</strong> feature tests that described behaviour in terms the whole team could read.</p>
+                    <p>Something I found particularly interesting was <strong>AI-assisted development</strong>. I undertook a five-week <a href="https://www.anthropic.com/claude-code" target="_blank" rel="noopener">Claude Code</a> rollout across the team, working out where these tools genuinely help, where they don't, and how to adopt them without quietly eroding code quality or review discipline.</p>
+                </div>
+            </article>
+            <article class="job" id="marshmallow" data-start="2024-09" data-end="2026-03">
+                <header>
+                    <h3 class="job-company"><img class="job-logo" src="content/companies/marshmallow.webp" alt="Marshmallow" width="159" height="75" loading="lazy"></h3>
+                    <p class="job-role">Associate Backend Engineer</p>
+                    <p>September 2024 to March 2026</p>
+                </header>
+                <div class="prose">
+                    <p>After graduating from university, I started working as an engineer at <a href="https://marshmallow.com" target="_blank" rel="noopener">Marshmallow</a>, within the <strong>car insurance retention</strong> domain. As a unicorn scale-up, Marshmallow operates in a fast-paced and often ambiguous environment, tackling complex challenges to better serve migrants coming into the UK.</p>
+                    <p>Working in this kind of environment has significantly strengthened my abilities as an engineer. Navigating evolving requirements and unclear problem spaces has pushed me to think more critically, take initiative, and make pragmatic decisions under uncertainty.</p>
+                    <p>In this role, I contributed by owning the implementation of new features within <strong>Spring Boot microservices</strong>. I also took on additional responsibilities as a <strong>Support Engineer</strong>, where I monitored service health, handled support requests, and led incident remediation efforts to ensure system reliability.</p>
+                </div>
+            </article>
+            <article class="job" id="sky" data-start="2022-10" data-end="2023-08">
+                <header>
+                    <h3 class="job-company"><img class="job-logo" src="content/companies/sky.webp" alt="Sky" width="140" height="86" loading="lazy"></h3>
+                    <p class="job-role">Software Developer</p>
+                    <p>October 2022 to August 2023</p>
+                </header>
+                <div class="prose">
+                    <p>I secured a year-long internship at <a href="https://www.sky.com/" target="_blank" rel="noopener">Sky</a>, where I worked as a backend <strong>Java developer</strong>. During this time, I contributed to both greenfield and brownfield backend applications across domains such as <strong>mobile provisioning, telephony, and broadband</strong>.</p>
+                    <p>This experience is where I built my core foundations as an engineer. Working on production systems taught me how to write clean, maintainable code, understand large codebases, and collaborate effectively within a team.</p>
+                    <p>I followed agile practices including <strong>Kanban, Test-Driven Development (TDD/ATDD), and Behaviour-Driven Development</strong>, which helped shape my approach to delivering reliable, well-tested software aligned with business needs.</p>
+                </div>
+            </article>
+            <article class="job" id="queen-mary" data-start="2021-09" data-end="2024-07" data-track="2">
+                <header>
+                    <h3 class="job-company"><img class="job-logo" src="content/companies/queen-mary.webp" alt="Queen Mary, University of London" width="214" height="57" loading="lazy"></h3>
+                    <p class="job-role">Lab Demonstrator</p>
+                    <p>September 2021 to July 2024</p>
+                </header>
+                <div class="prose">
+                    <p>Selected to assist at <strong>lab sessions and assessment for Computer Science modules</strong> at Queen Mary, which I scored highly in during my first and second years. Helping first-year students with these modules has allowed me to further understand some of the concepts taught.</p>
+                </div>
+            </article>
+            <article class="job" id="socialway" data-start="2021-06" data-end="2021-08">
+                <header>
+                    <h3 class="job-company"><img class="job-logo" src="content/companies/socialway.webp" alt="Socialway eServices" width="207" height="59" loading="lazy"></h3>
+                    <p class="job-role">Summer Intern</p>
+                    <p>June 2021 to August 2021</p>
+                </header>
+                <div class="prose">
+                    <p>Worked at <a href="https://socialwayeservices.com/" target="_blank" rel="noopener">Socialway eServices</a> together with the company's web team on various client websites. This included managing and updating page content through a CMS (WordPress).</p>
+                    <p>I was also tasked with improving the <strong>SEO of some client pages through JSON-LD Schema types</strong>. By the end of my internship I had <strong>written a program to do this automatically</strong>.</p>
+                </div>
+            </article>
+            <article class="job" id="national-guard" data-start="2019-06" data-end="2020-09">
+                <header>
+                    <img class="job-logo" src="content/companies/national-guard.webp" alt="" width="102" height="119" loading="lazy">
+                    <h3 class="job-company">Cypriot National Guard</h3>
+                    <p class="job-role">Artillery Soldier</p>
+                    <p>June 2019 to September 2020</p>
+                </header>
+                <div class="prose">
+                    <p>As part of my national service, I served 14 months as an artillery soldier. More specifically, I was a <strong>Radio and Communications Specialist</strong>, and part of my duty was contacting my battalion's brigade on a daily basis using mil-spec radio equipment, as well as operating the unit's communication center.</p>
+                </div>
+            </article>
         </div>
-    </div>
-</div>
+    </section>
 
-<!--Experience-->
-
-<div id="experience" class="mt-3 mb-5 pt-4" data-aos="fade-down" data-aos-duration="1000">
-    <div data-aos="fade-down" class="post-heading text-center pt-5">
-        <h3 class="display-4 font-weight-bold">Experience</h3>
-        <hr class="">
-    </div>
-    <div class="timeline-container">
-        <br>
-        <div class="top-section">
-            <h2 class="text-center">What I've worked on:</h2>
-        </div>
-        <br>
-        <br>
-        <div class="timeline" data-aos="">
-            <div class="line"></div>
-
-            <div class="section">
-                <div class="bead"></div>
-                <div class="content">
-                    <h2>Software Engineer</h2>
-                    <h4 class="time-period">April 2026 - Present</h4>
-                    <img src="https://cdn3.downdetector.com/cdn-cgi/image/width=384/https://cdn2.downdetector.com/static/uploads/logo/Giffgaff_logo_5.png"
-                         alt="GiffGaff Logo"
-                         style="width: 70%">
-                    <hr>
-                    <p class="fs-4">
-                        I currently work at <a href="https://www.giffgaff.com/" target="_blank">giffgaff</a> as part of
-                        their newly formed <strong>Broadband</strong> team, building the order fulfilment platform that
-                        takes a member from placing a broadband order all the way through to a completed engineer
-                        installation and live service.
-                        <br><br>
-                        The stack is <strong>Java (Spring Boot) microservices running on Kubernetes</strong>, communicating
-                        over <strong>Kafka</strong> and backed by <strong>PostgreSQL</strong>. Because the domain is new,
-                        there's been a lot of genuinely greenfield work — I recently <strong>architected cross-service
-                        support for a new Rewards product domain</strong> spanning three separate services, which meant
-                        extending a shared company-wide API contract, reworking the central product catalogue's domain
-                        model, and designing a product-sync capability from scratch. Making the call to build it
-                        event-driven rather than follow the legacy HTTP-triggered pattern — and then having to evidence
-                        and defend that decision — is the kind of ownership I've really enjoyed here.
-                        <br><br>
-                        A lot of my time goes on <strong>reliability and observability</strong>. I built a Kafka producer
-                        that captures upstream error codes into <strong>Snowflake</strong>, with a
-                        <strong>Streamlit</strong> dashboard on top, which gave the business its first real view of which
-                        upstream rejections were causing members to fail repeatedly when rebooking appointments. I also
-                        hold <strong>on-call responsibility</strong> for the services I build, and care a lot about
-                        testing — using <strong>mutation testing</strong> alongside line and branch coverage, and writing
-                        <strong>Cucumber</strong> feature tests that describe behaviour in terms the whole team can read.
-                        <br><br>
-                        Something I've found particularly interesting is <strong>AI-assisted development</strong>. I
-                        undertook a five-week <a href="https://www.anthropic.com/claude-code" target="_blank">Claude
-                        Code</a> rollout across the team, working out where these tools genuinely help, where they don't,
-                        and how to adopt them without quietly eroding code quality or review discipline.
-                    </p>
-                </div>
-            </div>
-
-            <div class="section">
-                <div class="bead"></div>
-                <div class="content">
-                    <h2>Associate Backend Engineer</h2>
-                    <h4 class="time-period">September 2024 - March 2026</h4>
-                    <img src="https://greatcampaign.com/wp-content/uploads/2024/03/marshmallow.png"
-                         alt="Marshmallow Logo"
-                         style="width: 70%">
-                    <hr>
-                    <p class="fs-4">
-                        After graduating from university, I started working as an engineer at
-                        <a href="https://marshmallow.com" target="_blank">Marshmallow</a>, working within the
-                        <strong>car insurance retention</strong> domain. As a Unicorn scale-up, Marshmallow operates in a fast-paced and often <strong>ambiguous environment</strong>,
-                        tackling complex challenges to better serve migrants coming into the UK.
-                        <br><br>
-                        Working in this kind of environment has significantly strengthened my abilities as an engineer. <strong>Navigating evolving requirements
-                        and unclear problem spaces has pushed me to think more critically</strong>, take initiative, and make pragmatic decisions under uncertainty.
-                        <br><br>
-                        In this role, I’ve contributed by owning the implementation of new features within <strong>Spring Boot microservices</strong>. I’ve also taken on
-                        additional responsibilities as a <strong>Support Engineer</strong>, where I monitored service health, handled support requests, and led incident
-                        remediation efforts to ensure system reliability.
-                    </p>
-                </div>
-            </div>
-
-            <div class="section">
-                <div class="bead"></div>
-                <div class="content">
-                    <h2>Software Developer</h2>
-                    <h4 class="time-period">October 2022 - August 2023</h4>
-                    <img src="https://static.skyassets.com/contentstack/assets/bltdc2476c7b6b194dd/blt14e1dac3775ec374/5edfe23ecfec112ba2621d12/Sky_Master_Brand_Logo_LARGE_RGB.png"
-                         alt="Sky Logo"
-                         style="width: 50%">
-                    <hr>
-                    <p class="fs-4">
-                        I secured a year-long internship at
-                        <a href="https://www.sky.com/" target="_blank">Sky</a>, where I worked as a backend
-                        <strong>Java developer</strong>. During this time, I contributed to both greenfield and
-                        brownfield backend applications across domains such as
-                        <strong>mobile provisioning, telephony, and broadband</strong>.
-                        <br><br>
-                        This experience is where I built my core foundations as an engineer. Working on production systems
-                        taught me how to <strong> write clean, maintainable code</strong>, understand large codebases, and collaborate effectively
-                        within a team.
-                        <br><br>
-                        I followed agile practices including <strong>Kanban, Test-Driven Development (TDD/ATDD), and Behaviour-Driven Development</strong>,
-                        which helped shape my approach to delivering reliable, well-tested software aligned with business needs.
-                    </p>
-                </div>
-            </div>
-
-            <div class="section">
-                <div class="bead"></div>
-                <div class="content">
-                    <h2>Lab Demonstrator</h2>
-                    <h4 class="time-period">September 2021 - July 2024</h4>
-                    <img src="https://www.russellgroup.ac.uk/sites/default/files/2025-02/QM_logo_Blue_RGB_0.png"
-                         alt="QMUL Logo" style="width: 70%">
-                    <hr>
-                    <p class="fs-4">
-                        Selected to <strong>assist at lab sessions and assessment
-                        for Computer Science modules at Queen Mary</strong>,
-                        which I scored highly in during my first and second years.
-                        Helping first-year students with these modules
-                        has allowed me to further understand some of the
-                        concepts taught.
-                    </p>
-                </div>
-            </div>
-
-            <div class="section">
-                <div class="bead"></div>
-                <div class="content">
-                    <h2>Summer Intern</h2>
-                    <h4 class="time-period">June 2021 - August 2021</h4>
-                    <img src="./content/Socialway.png" alt="" style="width: 80%">
-                    <hr>
-                    <p class="fs-4">
-                        Worked at <a href="https://socialwayeservices.com/" target="_blank">Socialway eServices</a>
-                        <strong>together with
-                            the company's web team </strong>on various client websites.
-                        This included managing and updating page content through
-                        a CMS (Wordpress). I was also tasked with improving the
-                        <strong>SEO of some client pages through JSON-LD Schema types. </strong>
-                        By the end of my internship I had <strong>written a program
-                        to do this automatically.</strong>
-                    </p>
-                </div>
-            </div>
-
-            <div class="section">
-                <div class="bead"></div>
-                <div class="content">
-                    <h2>Artillery Soldier</h2>
-                    <h4 class="time-period">June 2019 - September 2020</h4>
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Emblem_of_the_Cypriot_National_Guard.png/250px-Emblem_of_the_Cypriot_National_Guard.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
-                         alt=""
-                         style="width: 30%;">
-                    <hr>
-                    <p class="fs-4">
-                        As part of my national service, I served 14 months
-                        as an artillery soldier. More specifically, I was a
-                        <strong>Radio and Communications Specialist</strong>, and part of my duty
-                        was contacting my battalion's brigade on a daily basis
-                        using mil-spec radio equipment, as well as operating the
-                        unit's communication center.
-                    </p>
-                </div>
+    <section class="section on-pine" id="showcases">
+        <div class="wrap">
+            <h2 class="section-title">Showcases and talks <span class="emoji" aria-hidden="true">🎬</span></h2>
+            <div class="showcase-links">
+                <a class="showcase-link enter" href="showcases-and-talks.html#ccc-app" target="_blank" rel="noopener">
+                    <img src="content/app-poster.webp" alt="" width="1280" height="720" loading="lazy">
+                    <h3>Cyprus Comic Con app</h3>
+                    <p>The convention's official app, which I helped build for iOS and Android.</p>
+                </a>
+                <a class="showcase-link enter" href="showcases-and-talks.html#dlq-dashboard" target="_blank" rel="noopener">
+                    <img src="content/video-thumbs/dlq-dashboard.webp" alt="" width="960" height="540" loading="lazy">
+                    <h3>Marshmallow DLQ Dashboard</h3>
+                </a>
+                <a class="showcase-link enter" href="showcases-and-talks.html#ux-talk" target="_blank" rel="noopener">
+                    <img src="content/video-thumbs/ux-backend.webp" alt="" width="960" height="540" loading="lazy">
+                    <h3>UX: A Backend Perspective</h3>
+                </a>
             </div>
         </div>
-    </div>
-</div>
+    </section>
 
-
-<div class="container-fluid">
-    <!-- About -->
-    <div id="skills" class="container mt-5 pt-5 pb-5">
-        <div data-aos="fade-down" id="skills-heading" class="post-heading text-center pt-5">
-            <h3 class="display-4 font-weight-bold">My Skills</h3>
-            <hr class="w-50 mx-auto">
+    <section class="section skills" id="skills">
+        <div class="wrap">
+        <h2 class="section-title">Skills <span class="emoji" aria-hidden="true">📚</span></h2>
+        <p class="skills-intro">While I primarily specialise in backend Java development, I've worked with many different languages and frameworks through my job, university course and personal projects.</p>
+        <div class="skill-group">
+            <h3>Software development <span class="emoji" aria-hidden="true">⚙️</span></h3>
+            <ul class="skill-list">
+                <li><img src="content/icons/java.webp" alt="" width="96" height="96" loading="lazy">Java</li>
+                <li><img src="content/icons/spring.webp" alt="" width="96" height="96" loading="lazy">Spring</li>
+                <li><img src="content/icons/python.webp" alt="" width="96" height="96" loading="lazy">Python</li>
+                <li><img src="content/icons/sql.webp" alt="" width="96" height="96" loading="lazy">SQL</li>
+                <li><img src="content/icons/gradle.webp" alt="" width="96" height="96" loading="lazy">Gradle</li>
+                <li><img src="content/icons/maven.webp" alt="" width="96" height="96" loading="lazy">Maven</li>
+                <li><img src="content/icons/terraform.webp" alt="" width="96" height="96" loading="lazy">Terraform</li>
+                <li><img src="content/icons/visual-paradigm.webp" alt="" width="96" height="96" loading="lazy">Visual Paradigm</li>
+            </ul>
         </div>
-        <!-- TEXT -->
-        <div class="row justify-content-center">
-            <div class="main-content col-lg-6 text-center">
-                <h2 data-aos="zoom-in">My current tech-stack 📚</h2>
-                <hr>
-                <p data-aos="fade-up" class="fs-5">While I primarily specialise in backend Java development, I've worked
-                    with a multitude
-                    of different languages and frameworks as part of my job, university course and personal projects!</p>
-                <br>
-                <h3 data-aos="zoom-in">Web Development 🌐</h3>
-                <hr data-aos="flip-left">
-                <img data-aos="fade-up" src="./content/tech-stack/web-tech-stack.png" alt="" style="width:100%">
-                <br>
-                <br>
-                <br>
-                <h3 data-aos="zoom-in">Software Development ⚙️</h3>
-                <hr data-aos="flip-left">
-                <img data-aos="fade-up" src="./content/tech-stack/stack.png" alt="" style="width:100%">
-                <br>
-                <br>
-                <br>
-                <h3 data-aos="zoom-in">Development Tools 🛠️</h3>
-                <hr data-aos="flip-left">
-                <img data-aos="fade-up" src="./content/tech-stack/tools.png" alt="" style="width:100%">
-                <br>
-                <br>
-                <br>
-                <h3 data-aos="zoom-in">Currently Learning 📝</h3>
-                <hr data-aos="flip-left">
-                <img data-aos="fade-up" src="./content/tech-stack/currently-learning.png" alt="" style="width:100%">
-            </div>
+        <div class="skill-group">
+            <h3>Web development <span class="emoji" aria-hidden="true">🌐</span></h3>
+            <ul class="skill-list">
+                <li><img src="content/icons/html5.webp" alt="" width="96" height="96" loading="lazy">HTML</li>
+                <li><img src="content/icons/css3.webp" alt="" width="96" height="96" loading="lazy">CSS</li>
+                <li><img src="content/icons/javascript.webp" alt="" width="96" height="96" loading="lazy">JavaScript</li>
+                <li><img src="content/icons/react.webp" alt="" width="96" height="96" loading="lazy">React</li>
+                <li><img src="content/icons/vue.webp" alt="" width="96" height="96" loading="lazy">Vue</li>
+                <li><img src="content/icons/django.webp" alt="" width="96" height="96" loading="lazy">Django</li>
+                <li><img src="content/icons/bootstrap.webp" alt="" width="96" height="96" loading="lazy">Bootstrap</li>
+                <li><img src="content/icons/wordpress.webp" alt="" width="96" height="96" loading="lazy">WordPress</li>
+            </ul>
         </div>
-    </div>
-</div>
+        <div class="skill-group">
+            <h3>Tools <span class="emoji" aria-hidden="true">🛠️</span></h3>
+            <ul class="skill-list">
+                <li><img src="content/icons/docker.webp" alt="" width="96" height="96" loading="lazy">Docker</li>
+                <li><img src="content/icons/kubernetes.webp" alt="" width="96" height="96" loading="lazy">Kubernetes</li>
+                <li><img src="content/icons/aws.webp" alt="" width="96" height="96" loading="lazy">AWS</li>
+                <li><img src="content/icons/gitlab.webp" alt="" width="96" height="96" loading="lazy">GitLab</li>
+                <li><img src="content/icons/teamcity.webp" alt="" width="96" height="96" loading="lazy">TeamCity</li>
+                <li><img src="content/icons/linux.webp" alt="" width="96" height="96" loading="lazy">Linux</li>
+                <li><img src="content/icons/ubuntu.webp" alt="" width="96" height="96" loading="lazy">Ubuntu</li>
+                <li><img src="content/icons/intellij.webp" alt="" width="96" height="96" loading="lazy">IntelliJ IDEA</li>
+                <li><img src="content/icons/postman.webp" alt="" width="96" height="96" loading="lazy">Postman</li>
+                <li><img src="content/icons/jira.webp" alt="" width="96" height="96" loading="lazy">Jira</li>
+                <li><img src="content/icons/linear.webp" alt="" width="96" height="96" loading="lazy">Linear</li>
+                <li><img src="content/icons/claude.webp" alt="" width="96" height="96" loading="lazy">Claude</li>
+                <li><img src="content/icons/chatgpt.webp" alt="" width="96" height="96" loading="lazy">ChatGPT</li>
+                <li><img src="content/icons/cursor.webp" alt="" width="96" height="96" loading="lazy">Cursor</li>
+            </ul>
+        </div>
+        <div class="skill-group">
+            <h3>Currently learning <span class="emoji" aria-hidden="true">📝</span></h3>
+            <ul class="skill-list">
+                <li><img src="content/icons/kafka.webp" alt="" width="96" height="96" loading="lazy">Kafka</li>
+                <li><img src="content/icons/system-design.webp" alt="" width="96" height="96" loading="lazy">System design</li>
+            </ul>
+        </div>
+        </div>
+    </section>
+</main>
 
-
-<footer class="bg-dark text-center text-lg-start">
-    <!-- Copyright -->
-    <div class="footer-container pt-3">
-        <ul class="footer-icons d-flex justify-content-center pe-3">
-            <li><a href="https://www.linkedin.com/in/chrisloucaides/" target="_blank"><img width="50em"
-                                                                                           src="content/linkedin.png"
-                                                                                           alt=""></a></li>
-            <li><a href="mailto:info@chrisloucaides.com" target="_blank"><img width="50em" src="content/mail.png"
-                                                                              alt=""></a>
-            </li>
-            <li><a href="https://github.com/ChrisLoucaides/" target="_blank"><img class="github" width="50em"
-                                                                                  src="content/github_100px.png"
-                                                                                  alt=""></a>
-            </li>
-            <li class="twitter-icon"><a href="https://twitter.com/ChrisLoucaides/" target="_blank"><img width="50em"
-                                                                                                        src="content/twitter.png"
-                                                                                                        alt=""></a>
-            </li>
+<footer class="site-footer on-pine" id="contact">
+    <div class="wrap">
+        <h2 class="section-title">Get in touch <span class="emoji" aria-hidden="true">📬</span></h2>
+        <a class="email enter" href="mailto:info@chrisloucaides.com">info@chrisloucaides.com</a>
+        <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/chrisloucaides/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/ChrisLoucaides/" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://twitter.com/ChrisLoucaides/" target="_blank" rel="noopener">Twitter</a></li>
         </ul>
-    </div>
-    <div class="footer-text text-center pt-2 pb-1" style="background-color: rgba(0, 0, 0, 0.2);">
-        <p class="d-flex justify-content-center fs-6">©
-            <script>document.write(new Date().getFullYear())</script>
-            Copyright Christos Loucaides | &nbsp; <a href="index.html">Home</a></p>
+        <p class="copyright">© <span class="year">2026</span> Christos Loucaides</p>
     </div>
 </footer>
-
-<script>
-    AOS.init();
-</script>
-
 
 </body>
 </html>
