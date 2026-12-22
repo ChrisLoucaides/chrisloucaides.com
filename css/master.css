@@ -506,6 +506,33 @@ a[target="_blank"]::after {
     100% { opacity: 0; }
 }
 
+/* ---------- Page not found ---------- */
+
+/* The dark layer over the film is not needed on a plain background */
+.not-found::before {
+    content: none;
+}
+
+/* Three wide digits, sized to fill the same width as the name */
+.not-found .name {
+    font-size: min((min(100vw, var(--page)) - 2 * var(--gutter)) / 2.95, 46vh);
+}
+
+.not-found .name-first {
+    font-stretch: 150%;
+}
+
+.not-found .hero-role {
+    text-wrap: balance;
+    margin-top: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.not-found-text {
+    margin-block: 0.75rem 1.5rem;
+    font-size: var(--text-large);
+    line-height: 1.4;
+}
+
 /* ---------- About ---------- */
 
 .about {

@@ -6,6 +6,9 @@ RedirectMatch 404 /\.git
 # SECTION END GIT PROTECTION
 
 
+# The host's own "not found" page is broken and turns every bad link into a 500
+ErrorDocument 404 /404.html
+
 # Media and fonts are already compressed. Compressing them again also breaks
 # the range requests Safari needs to play video.
 <IfModule mod_setenvif.c>
